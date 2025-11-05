@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-500 text-white font-semibold py-2 px-4 rounded-lg hover:bg-blue-600 transition;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-200 text-gray-800 p-2 m-4  rounded-lg hover:bg-red-700 hover:text-white;
+  }
+  .gradient {
+    @apply box-decoration-clone bg-linear-to-r from-indigo-600 to-pink-500 px-2 text-white md:box-decoration-slice;
+  }
+  .grad {
+    @apply bg-linear-to-tr from-cyan-300  to-indigo-500;
+  }
+}
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap");
+
+html {
+  scroll-behavior: smooth;
+}
